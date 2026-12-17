@@ -1,0 +1,31 @@
+{
+  "name": "ksfraser/wordpress",
+  "description": "Reusable WordPress infrastructure classes for KSF plugins",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "require": {
+    "php": ">=7.3"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6",
+    "ksfraser/mock-wordpress": "dev-main as 1.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ksfraser\\Wordpress\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "ksfraser\\Wordpress\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "platform": {
+      "php": "7.3.0"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
